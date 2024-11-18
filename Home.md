@@ -1,3 +1,9 @@
 Welcome to the Blog wiki!
 
-## [Django](https://github.com/AMinSC/Blog/wiki/Make-blog-with-learning-for-Django)
+# Blog
+
+## Make blog with learning for Django
+
+## Make blog with learning for Spring Boot
+
+## Make blog with learning for .NET core
